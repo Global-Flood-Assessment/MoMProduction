@@ -1,5 +1,5 @@
-# The project is dead!!!
-
+> [!WARNING]
+> # The project is dead!!!
 # ModelofModels Production
 The following guide is tested on Ubuntu 18.04 and 20.04 LTS.  
 The current testing VM is a m1.small instance on [Jetstream cloud](https://portal.xsede.org/jetstream) with 2 vcpus, 4GB memory, 20GB storage with an extra 100GB volume attached.   
